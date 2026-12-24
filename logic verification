@@ -1,0 +1,27 @@
+SWYNEX VLSI - TASK 01
+LOGIC VERIFICATION
+
+R E A B | Expected | Calculated | Result
+-------------------------------------------
+0 0 0 0 | 0        | 0          | PASS
+0 0 0 1 | 0        | 0          | PASS
+0 0 1 0 | 0        | 0          | PASS
+0 0 1 1 | 0        | 0          | PASS
+0 1 0 0 | 0        | 0          | PASS
+0 1 0 1 | 0        | 0          | PASS
+0 1 1 0 | 0        | 0          | PASS
+0 1 1 1 | 1        | 1          | PASS
+1 0 0 0 | 0        | 0          | PASS
+1 0 0 1 | 0        | 0          | PASS
+1 0 1 0 | 0        | 0          | PASS
+1 0 1 1 | 0        | 0          | PASS
+1 1 0 0 | 0        | 0          | PASS
+1 1 0 1 | 0        | 0          | PASS
+1 1 1 0 | 0        | 0          | PASS
+1 1 1 1 | 0        | 0          | PASS
+
+-------------------------------------------
+Total Test Cases: 16
+Passed: 16
+Failed: 0
+FINAL STATUS: ALL TEST CASES PASSED
