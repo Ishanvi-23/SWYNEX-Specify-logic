@@ -1,0 +1,24 @@
+
+def validate_input(data):
+    required = ["reset", "enable", "input_a", "input_b"]
+
+    for signal in required:
+        if signal not in data or str(data[signal]).strip() == "":
+            return f"INCOMPLETE: {signal} is empty"
+
+    for signal in required:
+        if str(data[signal]).strip() not in ("0", "1"):
+            return f"INVALID: {signal} must be 0 or 1"
+
+    return "VALID"
+
+
+# Test example
+data = {
+    "reset": 0,
+    "enable": 1,
+    "input_a": 1,
+    "input_b": 1
+}
+
+print(validate_input(data))
