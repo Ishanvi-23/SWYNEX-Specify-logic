@@ -1,0 +1,16 @@
+print("A B C D | AND OR XOR NAND NOR XNOR")
+
+for A in range(2):
+    for B in range(2):
+        for C in range(2):
+            for D in range(2):
+
+                AND = A & B & C & D
+                OR = A | B | C | D
+                XOR = A ^ B ^ C ^ D
+                NAND = 1 - AND
+                NOR = 1 - OR
+                XNOR = 1 - XOR
+
+                print(A, B, C, D, "|",
+                      AND, OR, XOR, NAND, NOR, XNOR)
