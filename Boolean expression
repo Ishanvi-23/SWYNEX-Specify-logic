@@ -1,0 +1,7 @@
+Boolean expression 
+Y = Y = R̅ · E · A · B
+Connection 
+• NOT gate: Reset → R̅
+• AND gate 1: R̅ and Enable
+• AND gate 2: Input A and Input B
+• Final AND gate: outputs of the first two AND gates → Y
